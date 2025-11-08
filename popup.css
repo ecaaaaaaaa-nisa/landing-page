@@ -1,0 +1,101 @@
+/* popup.css */
+@keyframes popupFadeIn {
+  from { opacity: 0; transform: translateY(-10px) scale(0.98); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes popupFadeOut {
+  from { opacity: 1; transform: translateY(0) scale(1); }
+  to { opacity: 0; transform: translateY(-10px) scale(0.98); }
+}
+
+.popup-overlay {
+  position: fixed;
+  inset: 0;
+  display: none; /* visible when active */
+  align-items: center;
+  justify-content: center;
+  background: rgba(0,0,0,0.6);
+  z-index: 9999;
+  padding: 24px;
+}
+
+/* visible state controlled by JS by toggling .open */
+.popup-overlay.open { display: flex; animation: popupFadeIn 220ms ease forwards; }
+
+.popup-card {
+  background: #fff;
+  border-radius: 12px;
+  width: 420px;
+  max-width: calc(100% - 40px);
+  padding: 22px;
+  box-shadow: 0 18px 40px rgba(3, 23, 11, 0.25);
+  position: relative;
+  transform-origin: center;
+  font-family: inherit; /* keep same as page */
+}
+
+.popup-close {
+  position: absolute;
+  right: 12px;
+  top: 10px;
+  border: none;
+  background: transparent;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+  color: #666;
+}
+
+.popup-logo {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 35px;
+}
+
+/* adapt the existing .logo image + title sizes inside popup */
+.popup-logo img { width: 44px; height: 44px; border-radius: 8px; object-fit: cover; }
+.popup-logo h1 { font-size: 20px; margin: 0; color: #18392b; font-weight:700; }
+
+/* Title */
+.popup-title {
+  text-align: center;
+  color: #b3b2b2;
+  margin: 2px 0 12px;
+  font-size: 20px;
+}
+
+/* Form */
+.popup-form { display: grid; gap: 10px; margin-bottom: 10px; }
+.popup-label { display: block; font-size: 13px; color: #666; }
+.popup-input {
+  width: 100%;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #e6efe6;
+  margin-top: 6px;
+  font-size: 14px;
+}
+.pwd-wrap { display:flex; gap:8px; align-items:center; }
+.pwd-toggle { background:transparent; border:none; cursor:pointer; font-size:16px; }
+
+/* Buttons */
+.popup-btn { width:100%; padding:10px 12px; border-radius:8px; border:none; cursor:pointer; font-weight:600; }
+.popup-btn.primary { background:#6fbf8a; color:#fff; }
+.popup-btn.primary:hover { background:#1a5833; }
+
+.popup-or { text-align:center; color:#888; margin: 8px 0; font-size:13px; }
+.popup-socials { display:flex; gap:10px; justify-content:center; margin-bottom:10px; }
+.popup-socials .social { width:44px; height:44px; border-radius:10px; border:1px solid #eee; display:flex; align-items:center; justify-content:center; cursor:pointer; font-weight:700; background:#fff; }
+.popup-socials .google{ color:#db4437; } .popup-socials .fb{ color:#1877f2; }
+
+.popup-footer { text-align:center; font-size:13px; color:#666; margin-top:6px; }
+.popup-footer a { color:#1a5833; text-decoration:none; font-weight:600; }
+
+/* small devices */
+@media (max-width: 480px) {
+  .popup-card { padding:16px; width: 92%; }
+  .popup-logo h1 { font-size: 18px; }
+  .popup-title { font-size: 18px; }
+}

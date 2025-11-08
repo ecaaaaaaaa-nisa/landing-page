@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SayurKu</title>
+  <link rel="stylesheet" href="landing.css">
+  <link rel="stylesheet" href="popup.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+<header class="navbar">
+ <div class="logo">
+    <img src="Foto/Logo1.png" alt="SayurKu Logo">
+    <h1>SayurKu<span></span></h1>
+ </div>
+    <nav class="nav-links">
+      <a href="#Baner"> Home</a>
+      <a href="#about">About Us</a>
+      <a href="#product">Product</a>
+      <a href="#review">Review</a>
+      <a href="#Kontak Kami">Contact</a>
+    </nav>
+</header>
+
+<header class="banner-wrapper scroll-fade" id="Baner">
+    <div class="container">
+      <div class="slider" id="slider" aria-roledescription="carousel">
+        <div class="slide active" data-index="0" role="group" aria-roledescription="slide" aria-label="Slide 1 of 4">
+          <img src="Foto/Baner6.png" alt="Slide 1" class="slide-img">
+        </div>
+        <div class="slide" data-index="1" role="group" aria-roledescription="slide" aria-label="Slide 2 of 4">
+          <img src="Foto/Baner2.png" alt="Slide 2" class="slide-img">
+        </div>
+        <div class="slide" data-index="2" role="group" aria-roledescription="slide" aria-label="Slide 3 of 4">
+          <img src="Foto/Baner3.png" alt="Slide 3" class="slide-img">
+        </div>
+        <div class="slide" data-index="3" role="group" aria-roledescription="slide" aria-label="Slide 4 of 4">
+          <img src="Foto/Baner5.png" alt="Slide 4" class="slide-img">
+        </div>
+        <button class="nav prev" id="prev" aria-label="Previous slide">‹</button>
+        <button class="nav next" id="next" aria-label="Next slide">›</button>
+        <div class="dots" id="dots" role="tablist" aria-label="Slide dots"></div>
+      </div>
+    </div>
+  </header>
+
+<!-- Product -->
+<section id="product" class="category-section scroll-animate">
+  <div class="container">
+    <h2 class="section-title">Produk</h2>
+
+    <div class="category-grid">
+      <div class="category-card">
+        <img src="https://i.pinimg.com/1200x/ab/64/e4/ab64e40879fa9766f319176ae5cf327e.jpg" alt="Buah-Buahan">
+        <span class="category-label">Fruits</span>
+      </div>
+      <div class="category-card special">
+        <img src="https://i.pinimg.com/1200x/0e/62/f5/0e62f5ebfcbd7bb10bbd34922054173c.jpg" alt="Healthy Foods">
+        <div class="special-content">
+          <h3>Healthy Foods</h3>
+          <p> Healthy granola, delicious taste! The perfect choice for breakfast and snacks every day.</p>
+          <a href="#" class="btn-shop">SHOP NOW →</a>
+        </div>
+      </div>
+      <div class="category-card">
+        <img src="https://i.pinimg.com/1200x/95/59/60/955960841293985ca85e20d08ac6ef83.jpg" alt="Sayuran">
+        <span class="category-label">Vegetables</span>
+      </div>
+      <div class="category-card">
+        <img src="https://i.pinimg.com/1200x/87/ee/3a/87ee3aae499f2037f1370a5c2e48510d.jpg" alt="Berbagai macam Rempah">
+        <span class="category-label">Various kinds of Spices</span>
+      </div>
+      <div class="category-card">
+        <img src="Foto/Daging.png" alt="Berbagai macam daging">
+        <span class="category-label">Various kinds of Meats</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- about -->
+<section id="about" class="about-section scroll-slide-left">
+  <div class="about-container">
+    <div class="about-image">
+      <img src="Foto/about.png" alt="Tentang SayurKu">
+    </div>
+    <div class="about-content">
+      <h2>Tentang <span>SayurKu</span></h2>
+      <p>
+        SayurKu hadir untuk memudahkan Anda mendapatkan sayur dan bahan segar langsung dari petani lokal.
+        Kami berkomitmen menghadirkan produk berkualitas tinggi dengan harga terjangkau serta layanan yang cepat
+        dan ramah lingkungan.
+      </p>
+      <div class="about-features elegant">
+  <div class="feature-item">
+    <div class="icon"><i class="fa-solid fa-truck"></i></div>
+    <h4>Free Shipping</h4>
+  </div>
+
+  <div class="feature-item">
+    <div class="icon"><i class="fa-solid fa-shield-halved"></i></div>
+    <h4>Secure Payment</h4>
+  </div>
+
+  <div class="feature-item">
+    <div class="icon"><i class="fa-solid fa-rotate-right"></i></div>
+    <h4>Easy Returns</h4>
+  </div>
+
+  <div class="feature-item">
+    <div class="icon"><i class="fa-solid fa-percent"></i></div>
+    <h4>Discount Offers</h4>
+  </div>
+
+  <div class="feature-item">
+    <div class="icon"><i class="fa-solid fa-headset"></i></div>
+    <h4>24/7 Support</h4>
+  </div>
+</div>
+    <a href="https://wa.me/62895422390944" class="about-btn-elegant">
+      <i class="fa-brands fa-whatsapp"></i> Hubungi Kami
+    </a>
+  </div>
+</section>
+<br>
+<br>
+
+<!-- Kategori produk -->
+<section id="product" class="product-section scroll-slide-right" aria-label="Product">
+  <div class="container">
+      <div class="product-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="promo">Promo</button>
+        <button class="filter-btn" data-filter="cemilan">Cemilan Tradisional</button>
+        <button class="filter-btn" data-filter="herbs">Herbs</button>
+        <button class="filter-btn" data-filter="fruit">Fruit</button>
+        <button class="filter-btn" data-filter="Sayur">Sayur</button>
+        <button class="filter-btn" data-filter="bumbu">Bumbu Tradisional</button>
+      </div>
+    </div>
+    <div class="product-grid">
+      <div class="product-card" data-category="bumbu">
+        <div class="wishlist"><i class="fa-regular fa-heart"></i></div>
+        <img src="https://www.attin.co.id/image-product/img505-1715659719.jpg" alt="Bumbu Rawon">
+        <div class="product-info">
+          <h4>Bumbu Rawon</h4>
+          <p class="weight">25gr</p>
+          <p class="price">Rp17.000</p>
+          <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-category="herbs">
+        <div class="wishlist"><i class="fa-regular fa-heart"></i></div>
+        <img src="https://i.pinimg.com/1200x/98/30/75/983075e0e1c225138d343f89aee96981.jpg" alt="Lada Hitam Bubuk">
+        <div class="product-info">
+          <h4>Lada Hitam Bubuk</h4>
+          <p class="weight">100g</p>
+          <p class="price">Rp25.000</p>
+          <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-category="cemilan">
+        <div class="wishlist"><i class="fa-regular fa-heart"></i></div>
+        <img src="https://mir-s3-cdn-cf.behance.net/projects/404/57dbca206266695.Y3JvcCwyNTY3LDIwMDgsNDMyLDA.jpg" alt="Keripik Bayam">
+        <div class="product-info">
+          <h4>Keripik Bayam</h4>
+          <p class="weight">63gr</p>
+          <p class="price">Rp18.000</p>
+          <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-category="promo">
+        <div class="wishlist"><i class="fa-regular fa-heart"></i></div>
+        <img src="https://i.pinimg.com/736x/26/47/1d/26471d88f7159a4b4864f55f46d5173e.jpg" alt="Ikan Sisamo">
+        <div class="product-info">
+          <h4>Ikan Sisamo</h4>
+          <p class="weight">1kg</p>
+          <p class="price">Rp58.000 <span class="old-price">Rp65.000</span></p>
+          <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-category="fruit">
+        <div class="wishlist"><i class="fa-regular fa-heart"></i></div>
+        <img src="https://i.pinimg.com/1200x/d6/6b/25/d66b257fa3fb12c27b3b0e5f9ebf3885.jpg" alt="Kiwi Segar">
+        <div class="product-info">
+          <h4>Kiwi Segar</h4>
+          <p class="weight">500g</p>
+          <p class="price">Rp32.000</p>
+          <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+        </div>
+      </div>
+      <div class="product-card" data-category="Sayur">
+        <div class="wishlist"><i class="fa-regular fa-heart"></i></div>
+        <img src="https://media.istockphoto.com/id/1136511646/id/foto/brokoli-yang-dibungkus-dengan-foil-plastik-terisolasi-pada-latar-belakang-putih.jpg?s=170667a&w=0&k=20&c=L3-GRMGxcTn0jXrFwILra3KGqIYtk_GDmnb7ZI8H7pA=" alt="Brokoli Segar">
+        <div class="product-info">
+          <h4>Brokoli Segar</h4>
+          <p class="weight">500g</p>
+          <p class="price">Rp20.000</p>
+          <button class="add-cart"><i class="fa-solid fa-cart-plus"></i> Add to Cart</button>
+        </div>
+      </div>
+    </div>
+  </div>
+<section>
+<br>
+<br>
+<br>
+
+<!-- Review -->
+<section id="review" class="testimonial-section scroll-fade">
+  <div class="container">
+    <p class="small-title">REVIEW</p>
+    <h2 class="testimonial-title">
+      What Are They <span>Saying About Us</span>
+    </h2>
+    <div class="testimonial-slider" id="testimonialSlider">
+      <div class="testimonial-item active">
+        <div class="testimonial-text">
+          <div class="quote-line"></div>
+          <p class="quote">
+            <i class="fa-solid fa-quote-left"></i>
+            Harga terjangkau, anti lama, Produk berkualitas pokoknya senang banget deh.
+            <i class="fa-solid fa-quote-right"></i>
+          </p>
+          <h4>Firman</h4>
+          <p class="role">Customer</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+        </div>
+        <div class="testimonial-image">
+          <img src="https://i.pinimg.com/1200x/cd/4b/d9/cd4bd9b0ea2807611ba3a67c331bff0b.jpg" alt="Saul Goodman">
+        </div>
+      </div>
+      <div class="testimonial-item">
+        <div class="testimonial-text">
+          <div class="quote-line"></div>
+          <p class="quote">
+            <i class="fa-solid fa-quote-left"></i>
+            SayurKu memberikan pengalaman belanja segar yang luar biasa! 
+            Semua produk datang tepat waktu dan selalu berkualitas tinggi.
+            <i class="fa-solid fa-quote-right"></i>
+          </p>
+          <h4>Rina Putri</h4>
+          <p class="role">Pelanggan Setia</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i>
+          </div>
+        </div>
+        <div class="testimonial-image">
+          <img src="https://i.pinimg.com/1200x/cd/4b/d9/cd4bd9b0ea2807611ba3a67c331bff0b.jpg" alt="Rina">
+        </div>
+      </div>
+      <div class="testimonial-item">
+        <div class="testimonial-text">
+          <div class="quote-line"></div>
+          <p class="quote">
+            <i class="fa-solid fa-quote-left"></i>
+            Layanan cepat dan ramah, tampilannya juga user-friendly. Sangat membantu kegiatan sehari-hari saya!
+            <i class="fa-solid fa-quote-right"></i>
+          </p>
+          <h4>Andi Pratama</h4>
+          <p class="role">Customer</p>
+          <div class="stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i><i class="fa-regular fa-star"></i>
+          </div>
+        </div>
+        <div class="testimonial-image">
+          <img src="https://i.pinimg.com/1200x/cd/4b/d9/cd4bd9b0ea2807611ba3a67c331bff0b.jpg" alt="Andi">
+        </div>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonialDots"></div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer scroll-animate" id="Kontak Kami">
+  <img src="Foto/sayuran tumpah.png" alt="Sayuran Tumpah" class="footer-fruit-floating" />
+  <div class="footer-inner">
+    <div class="footer-container">
+    <div class="footer-col">
+      <h2 class="footer-logo"><span>SayurKu</span></h2>
+      <p>
+        TukangSayur menyediakan bahan makanan segar setiap hari untuk kebutuhan dapur Anda.
+        Dapatkan sayur, buah, dan kebutuhan dapur lainnya dengan mudah dan cepat.
+      </p>
+      <h4>Connect With Us</h4>
+      <div class="social-icons">
+        <a href="https://www.facebook.com/?locale=id_ID"><i class="fa-brands fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/febbcaa?igsh=bDJvZTNhZGU5MjVm&utm_source=qr"><i class="fa-brands fa-instagram"></i></a>
+        <a href="https://x.com/chatrynlyn7?s=21"><i class="fa-brands fa-x-twitter"></i></a>
+        <a href="https://www.tiktok.com/@wahwahwahh_?_t=ZS-90mPGmZvZdl&_r=1"><i class="fa-brands fa-tiktok"></i></a>
+        <a href="https://www.linkedin.com/in/annisafebrianti/"><i class="fa-brands fa-linkedin"></i></a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h3>Menu Cepat</h3>
+      <ul>
+        <li><a href="#Baner">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#product">Product</a></li>
+        <li><a href="#review">Review</a></li>
+        <li><a href="#https://wa.me/62895422390944">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col contact-info">
+      <h3>Kontak Kami</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Jl. Pasar Pocong No.12, Jakarta</li>
+        <li><i class="fa-solid fa-phone"></i> +62 895 4223 90944</li>
+        <li><i class="fa-solid fa-envelope"></i> support@SayurKu.id</li>
+        <li><i class="fa-solid fa-clock"></i> Senin–Sabtu: 08.00–18.00</li>
+      </ul>
+    </div>
+<script src="landing.js"></script>
+<script src="popup.js" defer></script>
+</body>
+</html>

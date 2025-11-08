@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Detail Produk - SayurKu</title>
+
+  <!-- gunakan CSS global Anda untuk navbar, font, dan style umum -->
+  <link rel="stylesheet" href="landing.css">
+  <!-- CSS khusus detail produk -->
+  <link rel="stylesheet" href="product-detail.css">
+  <link rel="stylesheet" href="popup.css">
+
+  <!-- ikon -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- navbar (reuse dari Landing Page) -->
+  <header class="navbar">
+   <div class="logo">
+      <img src="Foto/Logo1.png" alt="SayurKu Logo">
+      <h1>SayurKu<span>.</span></h1>
+   </div>
+   <nav class="nav-links">
+     <a href="index.html">Home</a>
+     <a href="#about">About Us</a>
+     <a href="index.html#product">Product</a>
+     <a href="#review">Review</a>
+     <a href="#Kontak Kami">Contact</a>
+   </nav>
+  </header>
+
+  <main class="detail-main container">
+    <!-- Kartu utama produk (desain mirip Figma) -->
+    <article class="product-card-big">
+      <button class="back-btn" onclick="history.back()" aria-label="Back">
+        <i class="fa-solid fa-arrow-left"></i>
+      </button>
+
+      <div class="left-col">
+        <div class="img-wrap">
+          <img id="detailImg" src="" alt="Gambar Produk">
+        </div>
+      </div>
+
+      <div class="center-col">
+        <h2 id="detailTitle">Nama Produk</h2>
+        <p id="detailDesc" class="desc">Deskripsi singkat produk akan ditampilkan di sini...</p>
+
+        <div class="meta-row">
+          <span id="detailWeight" class="weight">25gr</span>
+
+          <div class="price-box">
+            <div class="small-label">STARTS AT</div>
+            <div class="price-value" id="detailPrice">Rp17.000</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="right-col">
+        <button id="detailBuy" class="btn-buy">BUY NOW</button>
+      </div>
+    </article>
+
+    <!-- Produk Rekomendasi -->
+    <section class="recommend-section">
+      <h3>Disarankan untuk anda</h3>
+      <div id="recommendGrid" class="recommend-grid">
+        <!-- akan di-render dari JS -->
+      </div>
+    </section>
+  </main>
+
+  <script src="product-detail.js" defer></script>
+  <script src="popup.js" defer></script>
+</body>
+</html>

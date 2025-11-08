@@ -1,0 +1,36 @@
+<!-- popup.html -->
+<div id="sayurku-popup-overlay" class="popup-overlay" aria-hidden="true">
+  <div class="popup-card" role="dialog" aria-modal="true" aria-labelledby="popup-title">
+    <button class="popup-close" aria-label="Close popup">&times;</button>
+
+    <!-- Logo (ambil dari header .logo supaya konsisten) -->
+    <div class="popup-logo" id="popupLogo">
+      <!-- JS akan menyalin markup .logo dari halaman utama ke sini -->
+    </div>
+
+    <h2 id="popup-title" class="popup-title">Sign In</h2>
+
+    <form class="popup-form" id="loginForm" novalidate>
+      <label class="popup-label">Email
+        <input type="email" id="popupEmail" class="popup-input" placeholder="name@mail.com" required>
+      </label>
+
+      <label class="popup-label">Password
+        <div class="pwd-wrap">
+          <input type="password" id="popupPassword" class="popup-input" placeholder="********" required>
+          <button type="button" class="pwd-toggle" aria-label="Toggle password">👁️</button>
+        </div>
+      </label>
+
+      <button class="popup-btn primary" id="popupLoginBtn" type="submit">Masuk</button>
+    </form>
+
+    <div class="popup-or">atau masuk dengan</div>
+    <div class="popup-socials">
+      <button class="social google" aria-label="Google">G</button>
+      <button class="social fb" aria-label="Facebook">f</button>
+    </div>
+
+    <p class="popup-footer">Belum punya akun? <a href="#">Daftar</a></p>
+  </div>
+</div>
